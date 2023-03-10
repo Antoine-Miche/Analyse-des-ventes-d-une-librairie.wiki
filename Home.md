@@ -1,0 +1,1 @@
+Au cours de mes études, j'ai eu l'opportunité de réaliser une analyse des ventes d'une librairie. J'ai décidé d'aller encore plus loin en utilisant la puissance de Prophet, un outil d'analyse prédictive avancé, pour combler les données manquantes et essayer de prédire les tendances futures des ventes de la librairie.
